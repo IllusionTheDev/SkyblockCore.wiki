@@ -91,7 +91,7 @@ And to register
 
 ```java
 PacketManager packetManager = ...;
-PacketDirection direction = PacketDirection.INSTANCE_TO_PROXY; // Available types: INSTANCE_TO_PROXY, PROXY_TO_INSTANCE, PROXY_TO_PROXY
+PacketDirection direction = PacketDirection.PROXY_TO_PROXY; // Available types: INSTANCE_TO_PROXY, PROXY_TO_INSTANCE, PROXY_TO_PROXY
 PacketProcessor receiver = new PacketReceiver();
 
 packetManager.registerProcessor(direction, receiver);
