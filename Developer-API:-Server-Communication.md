@@ -7,8 +7,6 @@ Let's say you want to make a packet sent from the Proxy, to the Instance.
 @Getter
 public class WhateverMyPacketIs extends ProxyToServerPacket {
 
-    private static final String PROXY_ID = ProxyServer.getInstance().getName(); // Proxy ID
-
     private final int someData; // Some data stored in the packet
 
     public WhateverMyPacketIs(byte[] bytes) { // Used when reading
@@ -17,8 +15,8 @@ public class WhateverMyPacketIs extends ProxyToServerPacket {
         someData = readInt(); // Read the data
     }
 
-    public WhateverMyPacketIs(String targetServer, int someData) {
-        super(PROXY_ID, targetServer); // Write Proxy ID, along with the target server
+    public WhateverMyPacketIs(String proxyId, String targetServer, int someData) {
+        super(proxyId, targetServer); // Write Proxy ID, along with the target server
 
         this.someData = someData; // Set internal data
 
@@ -41,7 +39,7 @@ ProxiedPlayer player = ...;
 PacketManager packetManager = plugin.getPacketManager();
 String server = player.getServer().getInfo().getName();
 
-WhateverMyPacketIs packet = new WhateverMyPacketIs(server, 32); // Custom data (payload) is 32 on this example
+WhateverMyPacketIs packet = new WhateverMyPacketIs(ProxyServer.getInstance().getName(), server, 32); // Custom data (payload) is 32 on this example
 
 packetManager.send(packet);
 ```
