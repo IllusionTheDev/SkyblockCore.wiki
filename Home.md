@@ -46,9 +46,7 @@ If you'd like to help with the project, even as someone without any code experie
 
 ## Wiki content
 
-- t
-- -t
-- t
-- t
-- t
-- t
+- [Obtaining instance](https://github.com/IllusionTheDev/SkyblockCore/wiki/Developer-API#obtaining-instance)
+- [Registering custom command](https://github.com/IllusionTheDev/SkyblockCore/wiki/Developer-API#registering-custom-command)
+- [Server communication](https://github.com/IllusionTheDev/SkyblockCore/wiki/Developer-API#server-communication)
+- [Useful methods](https://github.com/IllusionTheDev/SkyblockCore/wiki/Developer-API#useful-methods-for-developers)
