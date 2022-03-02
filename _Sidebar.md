@@ -6,6 +6,10 @@
 
 <hr>
 
+### [Testing](https://www.github.com/IllusionTheDev/SkyblockCore/wiki/Testing/)
+
+<hr>
+
 ### [Developer API](https://github.com/IllusionTheDev/SkyblockCore/wiki/Developer-API)
 
 - #### [Obtaining instance](https://github.com/IllusionTheDev/SkyblockCore/wiki/Developer-API#obtaining-instance)
