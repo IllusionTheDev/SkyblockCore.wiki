@@ -16,5 +16,4 @@
 - #### [Registering custom command](https://github.com/IllusionTheDev/SkyblockCore/wiki/Developer-API#registering-custom-command)
 - #### [Server Communication](https://github.com/IllusionTheDev/SkyblockCore/wiki/Developer-API#server-communication)
 - #### [Useful methods for Developers](https://github.com/IllusionTheDev/SkyblockCore/wiki/Developer-API#useful-methods-for-developers)
-- #### []()
 
