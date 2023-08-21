@@ -14,17 +14,7 @@ To start, the plugin requires a SQL connection, used to store the islands and al
 
 ## Technical Aspects
 
-Each player currently occupies ~32.5KB max, with each island occupying ~4MB max on the SQL / MongoDB database (depending on the engine). This means that group islands are heavily optimized, as each player stores an Island UUID, which is then referenced to get the Island itself.
-
-All storage operations are done async (Island saving, pasting, and regenerating) when possible.
-
-RAM / DISK usage on the instance should be minimal. Around 2GB DISK and 2GB RAM per instance on older versions, increase if TPS drops.
-
-The islands are either saved in .mca (Mojang's format) or in .schematic (FAWE), format set in island-config.yml
-
-Islands worlds work on a pool system. By default, there are 25 slots (worlds) available for islands to temporarily take. 
-
-Servers communicate through Redis (or any other implementation available in the config). The communication is done via a Packet system, that is implemented in the `shared` package
+REWRITING
 
 ------------
 ## Some thoughts
